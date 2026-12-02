@@ -1,0 +1,565 @@
+{
+  "name": "Moldova",
+  "slug": "moldova",
+  "iso2": "MD",
+  "accent": "#0046AE",
+  "capital": "Chișinău",
+  "officialName": "Republic of Moldova",
+  "tagline": "Chișinău desks for the National Health Insurance Company and the tax service",
+  "population": "≈2.4 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Romanian"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "National Health Insurance Company steps written for the Ministry of Health",
+    "A plain statement that Transnistria is not run from Chișinău",
+    "Raion routing for Chișinău, Bălți, and Cahul, plus Gagauzia"
+  ],
+  "priorityServices": [
+    "health",
+    "education-research",
+    "finance",
+    "internal-affairs",
+    "labour-social-protection",
+    "agriculture"
+  ],
+  "nationalFocus": "Sending health-insurance, school, and identity files to the Chișinău ministry that holds them, and saying Transnistria is outside that administration.",
+  "geo": {
+    "levels": [
+      "Municipality or region",
+      "Raion",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Chișinău",
+        "districts": [
+          {
+            "name": "Centru",
+            "areas": [
+              "Centru",
+              "Botanica",
+              "Buiucani"
+            ]
+          },
+          {
+            "name": "Ialoveni",
+            "areas": [
+              "Ialoveni",
+              "Costești",
+              "Mileștii Mici"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bălți",
+        "districts": [
+          {
+            "name": "Bălți",
+            "areas": [
+              "Centru",
+              "Dacia",
+              "Slobozia"
+            ]
+          },
+          {
+            "name": "Fălești",
+            "areas": [
+              "Fălești",
+              "Sculeni",
+              "Călinești"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cahul",
+        "districts": [
+          {
+            "name": "Cahul",
+            "areas": [
+              "Cahul",
+              "Slobozia Mare",
+              "Giurgiulești"
+            ]
+          },
+          {
+            "name": "Cantemir",
+            "areas": [
+              "Cantemir",
+              "Cania",
+              "Leca"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Orhei",
+        "districts": [
+          {
+            "name": "Orhei",
+            "areas": [
+              "Orhei",
+              "Peresecina",
+              "Ivancea"
+            ]
+          },
+          {
+            "name": "Telenești",
+            "areas": [
+              "Telenești",
+              "Căzănești",
+              "Mândrești"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ungheni",
+        "districts": [
+          {
+            "name": "Ungheni",
+            "areas": [
+              "Ungheni",
+              "Cornești",
+              "Pârlița"
+            ]
+          },
+          {
+            "name": "Nisporeni",
+            "areas": [
+              "Nisporeni",
+              "Vărzărești",
+              "Grozești"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gagauzia",
+        "districts": [
+          {
+            "name": "Comrat",
+            "areas": [
+              "Comrat",
+              "Congaz",
+              "Chirsova"
+            ]
+          },
+          {
+            "name": "Ceadîr-Lunga",
+            "areas": [
+              "Ceadîr-Lunga",
+              "Copceac",
+              "Baurci"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state. The prime minister leads the government, which is responsible to Parliament. Chișinău does not administer Transnistria.",
+  "executive": "President Maia Sandu is head of state. Prime Minister Vasile Tofan leads the government. Verified 2 December 2026. Transnistria is not administered by this cabinet.",
+  "repoDescription": "Moldova citizen desk for Prime Minister Vasile Tofan's government, the National Health Insurance Company, and the ministries in Chișinău. Transnistria is outside this administration.",
+  "sources": [
+    "https://gov.md/",
+    "https://en.wikipedia.org/wiki/Government_of_Moldova"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health sets policy for the National Health Insurance Company and public hospitals.",
+      "services": [
+        {
+          "name": "Health insurance status",
+          "description": "A resident checks status with the National Health Insurance Company Residents of Moldova file this with Ministry of Health."
+        },
+        {
+          "name": "Family doctor registration",
+          "description": "A person registers with a family doctor Residents of Moldova file this with Ministry of Health."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "A family doctor refers a patient to a public hospital Residents of Moldova file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts Health insurance status when the applicant lives outside the main city",
+        "A Family doctor registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Hospital referral after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health insurance status packet, matching the civil identity record.",
+        "Scan Family doctor registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health insurance status",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident checks status with the National Health Insurance Company Residents of Moldova file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health insurance status form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health insurance status at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-research",
+      "name": "Ministry of Education and Research",
+      "icon": "GraduationCap",
+      "description": "Education and Research runs schools and the baccalaureate Residents of Moldova use Ministry of Education and Research for this work.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a public school Residents of Moldova file this with Ministry of Education and Research."
+        },
+        {
+          "name": "Baccalaureate certificate",
+          "description": "A graduate requests a baccalaureate certificate Residents of Moldova file this with Ministry of Education and Research."
+        },
+        {
+          "name": "University enrollment",
+          "description": "An admitted student enrolls at a public university Residents of Moldova file this with Ministry of Education and Research."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts School place when the applicant lives outside the main city",
+        "A Baccalaureate certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on University enrollment after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan Baccalaureate certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Moldova file this with Ministry of Education and Research."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Education and Research and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance oversees the State Tax Service Residents of Moldova use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "Tax code registration",
+          "description": "A person or business registers with the State Tax Service Residents of Moldova file this with Ministry of Finance."
+        },
+        {
+          "name": "Income declaration",
+          "description": "A taxpayer files the income declaration Residents of Moldova file this with Ministry of Finance."
+        },
+        {
+          "name": "VAT payer file",
+          "description": "A business opens a VAT payer file Residents of Moldova file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts Tax code registration when the applicant lives outside the main city",
+        "A Income declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on VAT payer file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax code registration packet, matching the civil identity record.",
+        "Scan Income declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax code registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business registers with the State Tax Service Residents of Moldova file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax code registration form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax code registration at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal Affairs issues the identity card and the passport Residents of Moldova use Ministry of Internal Affairs for this work.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Citizens apply for the identity card Residents of Moldova file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Passport",
+          "description": "Citizens apply for a passport Residents of Moldova file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Residence registration",
+          "description": "A household registers a residence Residents of Moldova file this with Ministry of Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts Identity card when the applicant lives outside the main city",
+        "A Passport file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card packet, matching the civil identity record.",
+        "Scan Passport supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for the identity card Residents of Moldova file this with Ministry of Internal Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card at Ministry of Internal Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-protection",
+      "name": "Ministry of Labour and Social Protection",
+      "icon": "HandHeart",
+      "description": "Labour and Social Protection pays social benefits and records employment Residents of Moldova use Ministry of Labour and Social Protection for this work.",
+      "services": [
+        {
+          "name": "Social benefit claim",
+          "description": "A person claims a social benefit Residents of Moldova file this with Ministry of Labour and Social Protection."
+        },
+        {
+          "name": "Pension file",
+          "description": "An insured person opens a pension file Residents of Moldova file this with Ministry of Labour and Social Protection."
+        },
+        {
+          "name": "Unemployment registration",
+          "description": "A job seeker registers at the employment office Residents of Moldova file this with Ministry of Labour and Social Protection."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts Social benefit claim when the applicant lives outside the main city",
+        "A Pension file file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Unemployment registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social benefit claim packet, matching the civil identity record.",
+        "Scan Pension file supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social benefit claim",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person claims a social benefit Residents of Moldova file this with Ministry of Labour and Social Protection."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social benefit claim form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social benefit claim at Ministry of Labour and Social Protection and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Food Industry",
+      "icon": "Wheat",
+      "description": "Agriculture and Food Industry runs farm payments and food safety Residents of Moldova use Ministry of Agriculture and Food Industry for this work.",
+      "services": [
+        {
+          "name": "Farm payment application",
+          "description": "A farmer applies for an agricultural payment Residents of Moldova file this with Ministry of Agriculture and Food Industry."
+        },
+        {
+          "name": "Farmer register",
+          "description": "A farm updates the farmer register Residents of Moldova file this with Ministry of Agriculture and Food Industry."
+        },
+        {
+          "name": "Phytosanitary certificate",
+          "description": "An exporter requests a phytosanitary certificate Residents of Moldova file this with Ministry of Agriculture and Food Industry."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts Farm payment application when the applicant lives outside the main city",
+        "A Farmer register file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Phytosanitary certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farm payment application packet, matching the civil identity record.",
+        "Scan Farmer register supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farm payment application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer applies for an agricultural payment Residents of Moldova file this with Ministry of Agriculture and Food Industry."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farm payment application form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farm payment application at Ministry of Agriculture and Food Industry and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure and Regional Development",
+      "icon": "Bus",
+      "description": "Infrastructure and Regional Development licenses drivers and vehicles and maintains roads.",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Drivers renew a driving licence Residents of Moldova file this with Ministry of Infrastructure and Regional Development."
+        },
+        {
+          "name": "Vehicle papers",
+          "description": "Owners update vehicle papers Residents of Moldova file this with Ministry of Infrastructure and Regional Development."
+        },
+        {
+          "name": "Road damage report",
+          "description": "A raion reports a failed road Residents of Moldova file this with Ministry of Infrastructure and Regional Development."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts Driving licence when the applicant lives outside the main city",
+        "A Vehicle papers file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road damage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving licence packet, matching the civil identity record.",
+        "Scan Vehicle papers supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers renew a driving licence Residents of Moldova file this with Ministry of Infrastructure and Regional Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving licence form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving licence at Ministry of Infrastructure and Regional Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digitalization",
+      "name": "Ministry of Economic Development and Digitalization",
+      "icon": "Radio",
+      "description": "This ministry runs economic policy and the digital government window Residents of Moldova use Ministry of Economic Development and Digitalization for this work.",
+      "services": [
+        {
+          "name": "MCabinet or digital signature",
+          "description": "A resident obtains the digital signature used for government services Residents of Moldova file this with Ministry of Economic Development and Digitalization."
+        },
+        {
+          "name": "Company registration pointer",
+          "description": "A founder is pointed to the company registration step Residents of Moldova file this with Ministry of Economic Development and Digitalization."
+        },
+        {
+          "name": "Digital service failure",
+          "description": "A user reports a failed government digital service Residents of Moldova file this with Ministry of Economic Development and Digitalization."
+        }
+      ],
+      "commonIssues": [
+        "In Moldova, which counter accepts MCabinet or digital signature when the applicant lives outside the main city",
+        "A Company registration pointer file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Digital service failure after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the MCabinet or digital signature packet, matching the civil identity record.",
+        "Scan Company registration pointer supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "MCabinet or digital signature",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A resident obtains the digital signature used for government services Residents of Moldova file this with Ministry of Economic Development and Digitalization."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the MCabinet or digital signature form must match the identity document Moldova already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge MCabinet or digital signature at Ministry of Economic Development and Digitalization and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
